@@ -1,0 +1,11 @@
+.env
+.venv/
+.cache/
+.tmp/
+knowledge_sources/
+local_index/
+local_index_test/
+chat_history/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
